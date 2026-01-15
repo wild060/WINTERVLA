@@ -1,5 +1,5 @@
 <mujoco model="turtlebot3_burger">
-  <compiler angle="radian" meshdir="/data/jinsup/js_mujoco/asset/robotis_tb3/assets" autolimits="true"/>
+  <compiler angle="radian" meshdir="/home/kangmingu/WinterVLA/mujoco_llm/asset/robotis_tb3/assets" autolimits="true"/>
 
   <option integrator="implicitfast"/>
 

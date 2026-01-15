@@ -1,7 +1,14 @@
 <mujoco model="tb3_factory">
-  <!-- 메인에서 meshdir을 아예 robotis_tb3/assets로 고정 -->
-  <compiler angle="radian" meshdir="/data/jinsup/js_mujoco/asset/robotis_tb3/assets" autolimits="true"/>
-
-  <include file="factory_cards.xml"/>
-  <include file="tb3_burger_sensor.xml"/>
+  <compiler angle="radian" meshdir="../asset/robotis_tb3/assets" autolimits="true"/>
+<include file="factory_cards.xml"/>
+<include file="tb3_burger_sensor.xml"/>
+<worldbody>
+<geom name="wall_row1_long" type="box" pos="0.0 -0.9 0.2" size="1.00 0.01 0.2" rgba="0.8 0.9 1.0 0.3" contype="1" conaffinity="1"/>
+<body name="radar_anchor" pos="0 0 0">
+<site name="radar_site" pos="0.1 0 0.1"/>
+</body>
+</worldbody>
+<sensor>
+<rangefinder name="front_radar" site="radar_site"/>
+</sensor>
 </mujoco>
